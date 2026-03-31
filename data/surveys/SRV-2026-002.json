@@ -1,0 +1,50 @@
+{
+  "survey_id": "SRV-2026-002",
+  "booking_id": "BK-2025-041",
+  "guest_id": "GUEST-003",
+  "property": "summit-lodge",
+  "check_in_date": "2025-04-01",
+  "check_out_date": "2025-04-08",
+  "survey_sent_at": "2025-04-09T10:00:00Z",
+  "survey_completed_at": "2025-04-09T17:45:00Z",
+  "status": "analyzed",
+  "nps_score": 10,
+  "response": {
+    "overall_satisfaction": 10,
+    "likelihood_return": 10,
+    "likelihood_recommend": 10,
+    "room_cleanliness": 5,
+    "room_comfort": 5,
+    "room_amenities": 5,
+    "room_value": 5,
+    "staff_friendliness": 5,
+    "staff_responsiveness": 5,
+    "staff_knowledge": 5,
+    "personalization": 5,
+    "dining_quality": 5,
+    "dining_variety": 4,
+    "dining_value": 4,
+    "facilities_general": 5,
+    "best_part": "Walking into room 301 and finding my green tea already steeping. After 36 stays it still gets me every time. You've built something special here.",
+    "improvement": "More plant-based protein options at breakfast would be great.",
+    "staff_standout": "Carlos at ski concierge always has my equipment ready and knows exactly how I like my bindings. Eight years of trust.",
+    "future_interest": "Summit Lodge (Aspen)"
+  },
+  "category_scores": {
+    "room": 5.0,
+    "service": 5.0,
+    "dining": 4.33,
+    "facilities": 5.0,
+    "overall": 10.0
+  },
+  "sentiment": "positive",
+  "themes": [
+    "personalization_exceptional",
+    "staff_recognition_carlos",
+    "dining_plant_based_gap",
+    "loyalty_highly_expressed",
+    "room_301_always"
+  ],
+  "analyzed_at": "2025-04-10T09:00:00Z",
+  "analyst_notes": "Perfect NPS. Long-term platinum guest expressing deep loyalty. Plant-based protein gap at breakfast — second mention this season. Carlos deserves recognition."
+}

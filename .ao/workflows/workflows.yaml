@@ -1,0 +1,77 @@
+default_workflow_ref: daily-arrivals
+
+workflows:
+  - id: daily-arrivals
+    name: "Daily Arrivals Processing"
+    description: "Process today's arriving guests — build/update profiles, assign rooms, generate welcome packages"
+    phases:
+      - ingest-bookings
+      - build-profiles
+      - assign-rooms
+      - review-assignments:
+          on_verdict:
+            rework:
+              target: assign-rooms
+            escalate:
+              target: done
+          max_rework_attempts: 2
+      - generate-welcome
+    post_success:
+      merge:
+        strategy: squash
+        target_branch: main
+        create_pr: false
+        auto_merge: true
+        cleanup_worktree: true
+
+  - id: service-request
+    name: "Guest Service Request"
+    description: "Handle during-stay service requests and incidents with tier-aware response"
+    phases:
+      - triage-request
+      - assess-severity:
+          on_verdict:
+            routine:
+              target: resolve-service
+            priority:
+              target: resolve-service
+            recovery:
+              target: resolve-service
+            escalate:
+              target: done
+      - resolve-service
+      - follow-up
+
+  - id: post-stay-feedback
+    name: "Post-Stay Feedback Processing"
+    description: "Process guest surveys, analyze satisfaction, update profiles"
+    phases:
+      - send-surveys
+      - analyze-responses
+      - assess-satisfaction:
+          on_verdict:
+            delighted:
+              target: update-profiles-post-stay
+            satisfied:
+              target: update-profiles-post-stay
+            at-risk:
+              target: update-profiles-post-stay
+            escalate:
+              target: done
+      - update-profiles-post-stay
+
+  - id: weekly-satisfaction-review
+    name: "Weekly Satisfaction Review"
+    description: "Aggregate metrics, analyze trends, process loyalty, compile GM report"
+    phases:
+      - aggregate-metrics
+      - analyze-trends
+      - update-loyalty
+      - compile-report
+    post_success:
+      merge:
+        strategy: squash
+        target_branch: main
+        create_pr: false
+        auto_merge: true
+        cleanup_worktree: true

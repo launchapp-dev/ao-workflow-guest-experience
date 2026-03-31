@@ -1,0 +1,121 @@
+program_name: "The Inner Circle"
+program_description: "Our loyalty program recognizing guests who have made our properties their home away from home"
+
+tiers:
+  bronze:
+    id: bronze
+    name: "Bronze"
+    qualification:
+      min_stays_per_year: 1
+      max_stays_per_year: 4
+      min_nights_per_year: 1
+      max_nights_per_year: 9
+    perks:
+      - id: welcome_amenity
+        description: "Welcome amenity on arrival"
+      - id: late_checkout_request
+        description: "Late checkout upon request (subject to availability)"
+      - id: member_rate
+        description: "Exclusive member rate (5% off best available)"
+    upgrade_policy: "No automatic upgrade eligibility"
+    downgrade_policy: "Assessed at annual review (January 1)"
+    notification_message: "Welcome to The Inner Circle. We're glad you're here."
+
+  silver:
+    id: silver
+    name: "Silver"
+    qualification:
+      min_stays_per_year: 5
+      max_stays_per_year: 9
+      min_nights_per_year: 10
+      max_nights_per_year: 24
+    perks:
+      - id: welcome_amenity
+        description: "Enhanced welcome amenity on arrival"
+      - id: guaranteed_late_checkout
+        description: "Guaranteed late checkout until 13:00"
+      - id: room_upgrade_space_available
+        description: "Room upgrade upon arrival (space available)"
+      - id: breakfast_3plus_nights
+        description: "Complimentary breakfast for stays of 3+ nights"
+      - id: member_rate
+        description: "Exclusive member rate (10% off best available)"
+    upgrade_policy: "Upgrade when availability allows, same category"
+    downgrade_policy: "Assessed at annual review (January 1). Grandfathered to Silver minimum if previously Gold."
+    notification_message: "You've reached Silver status in The Inner Circle. Enjoy guaranteed late checkout and room upgrades."
+
+  gold:
+    id: gold
+    name: "Gold"
+    qualification:
+      min_stays_per_year: 10
+      max_stays_per_year: 19
+      min_nights_per_year: 25
+      max_nights_per_year: 49
+    perks:
+      - id: welcome_amenity
+        description: "Premium welcome amenity selected for your preferences"
+      - id: guaranteed_upgrade
+        description: "Guaranteed room upgrade upon arrival"
+      - id: guaranteed_early_checkin
+        description: "Guaranteed early check-in from 12:00"
+      - id: guaranteed_late_checkout
+        description: "Guaranteed late checkout until 14:00"
+      - id: complimentary_breakfast
+        description: "Complimentary breakfast every day of stay"
+      - id: fb_credit
+        description: "$50 F&B credit per stay"
+      - id: member_rate
+        description: "Exclusive member rate (15% off best available)"
+      - id: priority_reservations
+        description: "Priority restaurant and spa reservations"
+    upgrade_policy: "Always offer upgrade, up to suite category"
+    downgrade_policy: "Assessed at annual review. Minimum Silver if previously Gold."
+    notification_message: "Congratulations on Gold status in The Inner Circle. Your dedicated concierge team looks forward to serving you."
+
+  platinum:
+    id: platinum
+    name: "Platinum"
+    qualification:
+      min_stays_per_year: 20
+      min_nights_per_year: 50
+    perks:
+      - id: all_gold_perks
+        description: "All Gold tier perks"
+      - id: suite_upgrade
+        description: "Suite upgrade when available"
+      - id: dedicated_concierge
+        description: "Dedicated personal concierge with direct line"
+      - id: guaranteed_early_late
+        description: "Early check-in from 10:00 / Late checkout until 16:00"
+      - id: annual_complimentary_stay
+        description: "One complimentary weekend stay per year (2 nights, base room)"
+      - id: gm_recognition
+        description: "Personal welcome note from General Manager"
+      - id: transportation
+        description: "Complimentary airport transfer on stays of 2+ nights"
+      - id: member_rate
+        description: "Exclusive member rate (20% off best available)"
+      - id: milestone_gifts
+        description: "Milestone recognition gifts at 10th, 25th, 50th, 100th stays"
+    upgrade_policy: "Full discretion — always offer the best available accommodation"
+    downgrade_policy: "Never downgraded mid-year. Annual review: if below Gold qualification, moves to Gold (never lower)."
+    notification_message: "Welcome to Platinum in The Inner Circle. You have a dedicated concierge available to you directly at any time."
+
+rules:
+  tier_change:
+    upgrades: "Effective immediately upon qualification — applied to current stay if mid-stay"
+    downgrades: "Only at annual review (January 1). Never mid-stay. Never below one tier from previous year."
+    grandfathering: "Guests who qualified at a tier last year start this year one tier below their peak"
+
+  annual_review_date: "January 1"
+
+  milestone_recognition:
+    - stays: 10
+      gift: "Engraved keepsake and handwritten GM note"
+    - stays: 25
+      gift: "Complimentary spa day for two"
+    - stays: 50
+      gift: "Weekend stay for two including all meals"
+    - nights: 100
+      gift: "Custom experience curated by concierge team"

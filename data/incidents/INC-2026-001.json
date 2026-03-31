@@ -1,0 +1,53 @@
+{
+  "incident_id": "INC-2026-001",
+  "created_at": "2026-03-29T22:35:00Z",
+  "guest_id": "GUEST-003",
+  "booking_id": "BK-2026-003",
+  "property": "summit-lodge",
+  "category": "noise_disturbance",
+  "severity": "medium",
+  "description": "Platinum guest in Room 301 reported significant noise from Room 201 below — described as a 'loud party with music and shouting' starting around 22:00. Guest has a documented noise sensitivity and had an early morning ski run planned for 07:00.",
+  "timeline": [
+    {
+      "timestamp": "2026-03-29T22:30:00Z",
+      "action": "Guest called front desk to report noise",
+      "actor": "Front desk agent (night shift)"
+    },
+    {
+      "timestamp": "2026-03-29T22:35:00Z",
+      "action": "Service log entry created, service-coordinator notified",
+      "actor": "system"
+    },
+    {
+      "timestamp": "2026-03-29T22:40:00Z",
+      "action": "Duty manager contacted Room 201 guests and requested noise reduction. Immediate compliance.",
+      "actor": "Duty Manager"
+    },
+    {
+      "timestamp": "2026-03-29T22:55:00Z",
+      "action": "Guest in 301 called back — confirmed noise stopped. Offered room move, declined. Offered spa credit.",
+      "actor": "Duty Manager"
+    },
+    {
+      "timestamp": "2026-03-29T23:05:00Z",
+      "action": "Spa credit ($150) authorized and applied to guest profile",
+      "actor": "Duty Manager"
+    }
+  ],
+  "resolution": {
+    "status": "resolved",
+    "resolution_summary": "Noise eliminated within 10 minutes. Guest satisfied with response speed. Declined room change. Accepted spa credit.",
+    "comp_offered": {
+      "type": "spa_credit",
+      "amount_usd": 150,
+      "applied": true
+    },
+    "guest_satisfaction_outcome": "partially_recovered",
+    "resolved_at": "2026-03-29T23:05:00Z",
+    "resolved_by": "Duty Manager"
+  },
+  "follow_up_required": true,
+  "follow_up_notes": "Guest is Platinum with 37 stays. This incident, even resolved quickly, should be acknowledged with a personal note from the GM. Also: flag Room 201 guests for potential future placement away from Platinum guests.",
+  "profile_update_flag": "Add incident note to GUEST-003: noise disturbance 2026-03-29, resolved, spa credit given. Reinforce noise_sensitive flag with supporting incident.",
+  "post_stay_survey_note": "If survey NPS < 9 for this stay, recovery was insufficient. Escalate to GM review."
+}

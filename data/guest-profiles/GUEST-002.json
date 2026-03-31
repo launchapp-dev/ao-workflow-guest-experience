@@ -1,0 +1,46 @@
+{
+  "guest_id": "GUEST-002",
+  "first_name": "Priya",
+  "last_name": "Sharma",
+  "email": "priya.sharma@gmail.com",
+  "phone": "+1-415-555-0287",
+  "loyalty_tier": "bronze",
+  "loyalty": {
+    "member_since": "2026-04-01",
+    "total_stays": 0,
+    "total_nights": 0,
+    "total_spend_usd": 0,
+    "points_balance": 0,
+    "current_year_stays": 0,
+    "current_year_nights": 0
+  },
+  "preferences": {
+    "room": {
+      "floor": null,
+      "view": "ocean",
+      "bed_type": "king",
+      "temperature_f": null
+    },
+    "dietary": {
+      "restrictions": [],
+      "preferences": [],
+      "coffee": null
+    },
+    "pillow": null,
+    "wake_up_call": null,
+    "minibar": [],
+    "newspaper": null,
+    "special_needs": []
+  },
+  "inferred_preferences": [],
+  "stay_history": [],
+  "flags": {
+    "vip": false,
+    "noise_sensitive": false,
+    "accessibility_needs": false,
+    "frequent_complaints": false,
+    "honeymoon": true
+  },
+  "relationship_notes": "New guest — first stay is her honeymoon with husband Arun. No prior history to draw on. Make every detail count — first impressions for this property and brand.",
+  "updated_at": "2026-03-20T09:45:00Z"
+}

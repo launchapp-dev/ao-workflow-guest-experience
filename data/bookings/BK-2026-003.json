@@ -1,0 +1,19 @@
+{
+  "booking_id": "BK-2026-003",
+  "guest_id": "GUEST-003",
+  "property": "summit-lodge",
+  "check_in_date": "2026-04-01",
+  "check_out_date": "2026-04-08",
+  "room_type_requested": "standard",
+  "guests_count": 1,
+  "special_requests": [
+    "Ski storage needed",
+    "Early breakfast at 6:30am (ski lift opens at 7am)",
+    "Boot warming room access"
+  ],
+  "occasion": null,
+  "rate_code": "PLATINUM_MEMBER",
+  "notes": "Platinum member, 37 stays. Solo ski trip. Always books early season.",
+  "created_at": "2026-02-28T16:30:00Z",
+  "status": "confirmed"
+}

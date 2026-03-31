@@ -1,0 +1,170 @@
+{
+  "entries": [
+    {
+      "log_id": "SL-2026-001",
+      "timestamp": "2026-03-28T14:32:00Z",
+      "guest_id": "GUEST-003",
+      "booking_id": "BK-2026-003",
+      "property": "summit-lodge",
+      "request_type": "dining",
+      "description": "Guest requested early breakfast at 06:15 instead of standard 06:30 opening — wants to catch first lift",
+      "severity": "routine",
+      "assigned_to": "restaurant_team",
+      "status": "resolved",
+      "resolution_notes": "Arranged private breakfast table at 06:15. Kitchen confirmed.",
+      "satisfaction_outcome": "positive",
+      "comp_offered": null
+    },
+    {
+      "log_id": "SL-2026-002",
+      "timestamp": "2026-03-28T19:45:00Z",
+      "guest_id": "GUEST-001",
+      "booking_id": "BK-2026-001",
+      "property": "meridian",
+      "request_type": "housekeeping",
+      "description": "Requested extra desk lamp — existing lamp insufficient for late-night work",
+      "severity": "routine",
+      "assigned_to": "housekeeping",
+      "status": "resolved",
+      "resolution_notes": "Delivered additional work lamp within 15 minutes.",
+      "satisfaction_outcome": "positive",
+      "comp_offered": null
+    },
+    {
+      "log_id": "SL-2026-003",
+      "timestamp": "2026-03-29T08:10:00Z",
+      "guest_id": "GUEST-005",
+      "booking_id": "BK-2026-005",
+      "property": "coastal-haven",
+      "request_type": "complaint",
+      "description": "Oat milk not in minibar despite it being a standing request on profile. Guest is frustrated — this happened once before (2025).",
+      "severity": "recovery",
+      "assigned_to": "concierge",
+      "status": "resolved",
+      "resolution_notes": "Delivered oat milk and full vegan minibar restock within 20 minutes. Apologized personally. Offered complimentary vegan breakfast in bed.",
+      "satisfaction_outcome": "recovered",
+      "comp_offered": {
+        "type": "complimentary_service",
+        "description": "Vegan breakfast in bed for two",
+        "value_usd": 85
+      }
+    },
+    {
+      "log_id": "SL-2026-004",
+      "timestamp": "2026-03-29T22:30:00Z",
+      "guest_id": "GUEST-003",
+      "booking_id": "BK-2026-003",
+      "property": "summit-lodge",
+      "request_type": "complaint",
+      "description": "Noise from room below — sounds like a party. Guest is noise-sensitive. Cannot sleep.",
+      "severity": "recovery",
+      "assigned_to": "duty_manager",
+      "status": "resolved",
+      "resolution_notes": "Party room contacted and asked to keep noise down. Immediate compliance. Offered room change — guest declined (prefers Room 301). Provided complimentary spa credit.",
+      "satisfaction_outcome": "partially_recovered",
+      "comp_offered": {
+        "type": "spa_credit",
+        "description": "$150 spa credit",
+        "value_usd": 150
+      }
+    },
+    {
+      "log_id": "SL-2026-005",
+      "timestamp": "2026-03-30T10:00:00Z",
+      "guest_id": "GUEST-001",
+      "booking_id": "BK-2026-001",
+      "property": "meridian",
+      "request_type": "transport",
+      "description": "Airport transfer needed — departure at 14:30, needs pickup at 12:30",
+      "severity": "routine",
+      "assigned_to": "concierge",
+      "status": "resolved",
+      "resolution_notes": "Black car reserved for 12:30. Confirmation sent to guest email.",
+      "satisfaction_outcome": "positive",
+      "comp_offered": null
+    },
+    {
+      "log_id": "SL-2026-006",
+      "timestamp": "2026-03-30T16:15:00Z",
+      "guest_id": "GUEST-002",
+      "booking_id": "BK-2026-002",
+      "property": "coastal-haven",
+      "request_type": "spa",
+      "description": "Couples massage booking for tomorrow afternoon",
+      "severity": "priority",
+      "assigned_to": "spa_team",
+      "status": "resolved",
+      "resolution_notes": "Couples suite booked for 14:00 tomorrow. Honeymoon package upgrade offered at no charge.",
+      "satisfaction_outcome": "positive",
+      "comp_offered": {
+        "type": "upgrade",
+        "description": "Spa couples suite upgrade (honeymoon package)",
+        "value_usd": 120
+      }
+    },
+    {
+      "log_id": "SL-2026-007",
+      "timestamp": "2026-03-31T07:50:00Z",
+      "guest_id": "GUEST-003",
+      "booking_id": "BK-2026-003",
+      "property": "summit-lodge",
+      "request_type": "equipment",
+      "description": "Ski binding loose on right ski — unsafe for mountain",
+      "severity": "priority",
+      "assigned_to": "ski_concierge",
+      "status": "resolved",
+      "resolution_notes": "Equipment brought to ski shop. Binding repaired and re-tested in 30 minutes. Replacement ski set offered while repair in progress.",
+      "satisfaction_outcome": "positive",
+      "comp_offered": null
+    },
+    {
+      "log_id": "SL-2026-008",
+      "timestamp": "2026-03-31T09:00:00Z",
+      "guest_id": "GUEST-004",
+      "booking_id": "BK-2026-004",
+      "property": "meridian",
+      "request_type": "complaint",
+      "description": "Gluten-containing items were left in minibar despite dietary restriction on file. Guest with celiac disease is concerned about cross-contamination.",
+      "severity": "recovery",
+      "assigned_to": "concierge",
+      "status": "in_progress",
+      "resolution_notes": "Minibar cleared and restocked with certified gluten-free items. Housekeeping manager apologized personally. Offered complimentary dinner at restaurant with dedicated gluten-free menu.",
+      "satisfaction_outcome": "pending",
+      "comp_offered": {
+        "type": "complimentary_dining",
+        "description": "Complimentary dinner for two with dedicated GF menu service",
+        "value_usd": 180
+      }
+    },
+    {
+      "log_id": "SL-2026-009",
+      "timestamp": "2026-03-31T11:30:00Z",
+      "guest_id": "GUEST-005",
+      "booking_id": "BK-2026-005",
+      "property": "coastal-haven",
+      "request_type": "activities",
+      "description": "Private yoga session on the beach for tomorrow morning at 07:30",
+      "severity": "routine",
+      "assigned_to": "activities_team",
+      "status": "resolved",
+      "resolution_notes": "Beach yoga arranged with our resident instructor for 07:30. Private session confirmed.",
+      "satisfaction_outcome": "positive",
+      "comp_offered": null
+    },
+    {
+      "log_id": "SL-2026-010",
+      "timestamp": "2026-03-31T14:00:00Z",
+      "guest_id": "GUEST-001",
+      "booking_id": "BK-2026-001",
+      "property": "meridian",
+      "request_type": "housekeeping",
+      "description": "Additional sparkling water needed — finished minibar stock by midday (working long hours in room)",
+      "severity": "routine",
+      "assigned_to": "housekeeping",
+      "status": "resolved",
+      "resolution_notes": "6-pack Pellegrino delivered. Note added to profile: consider stocking double quantity for multi-night stays.",
+      "satisfaction_outcome": "positive",
+      "comp_offered": null
+    }
+  ]
+}

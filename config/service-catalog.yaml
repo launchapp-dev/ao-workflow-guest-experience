@@ -1,0 +1,190 @@
+services:
+  spa:
+    category: spa
+    items:
+      - id: swedish_massage_60
+        name: "Swedish Massage — 60 min"
+        price_usd: 180
+        duration_mins: 60
+        lead_time_mins: 120
+        availability: "08:00-20:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: deep_tissue_massage_90
+        name: "Deep Tissue Massage — 90 min"
+        price_usd: 265
+        duration_mins: 90
+        lead_time_mins: 120
+        availability: "08:00-19:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: couples_massage
+        name: "Couples Massage — 90 min"
+        price_usd: 500
+        duration_mins: 90
+        lead_time_mins: 240
+        availability: "10:00-18:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: facial_signature
+        name: "Signature Facial — 75 min"
+        price_usd: 220
+        duration_mins: 75
+        lead_time_mins: 120
+        availability: "09:00-19:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+  dining:
+    category: dining
+    items:
+      - id: restaurant_reservation
+        name: "Restaurant Reservation"
+        price_usd: 0
+        lead_time_mins: 60
+        availability: "Restaurant hours"
+        notes: "Seating subject to availability"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: room_service
+        name: "Room Service — Full Menu"
+        price_usd: 0
+        lead_time_mins: 30
+        availability: "Restaurant hours"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: private_dining
+        name: "Private In-Room Dining Experience"
+        price_usd: 150
+        lead_time_mins: 240
+        availability: "18:00-22:00"
+        notes: "Includes setup, dedicated server, curated menu"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: chef_table
+        name: "Chef's Table Experience"
+        price_usd: 350
+        lead_time_mins: 1440
+        availability: "19:00-21:00"
+        notes: "Maximum 6 guests, advance reservation required"
+        properties: [meridian, coastal-haven]
+
+  transport:
+    category: transport
+    items:
+      - id: airport_transfer
+        name: "Airport Transfer (luxury sedan)"
+        price_usd: 125
+        lead_time_mins: 120
+        availability: "24/7"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: city_tour_private
+        name: "Private City Tour — Half Day"
+        price_usd: 450
+        lead_time_mins: 480
+        availability: "09:00-17:00"
+        properties: [meridian]
+
+      - id: helicopter_tour
+        name: "Scenic Helicopter Tour"
+        price_usd: 1200
+        lead_time_mins: 1440
+        availability: "10:00-16:00"
+        notes: "Weather dependent"
+        properties: [coastal-haven, summit-lodge]
+
+  activities:
+    category: activities
+    items:
+      - id: surf_lesson_private
+        name: "Private Surf Lesson — 2 hrs"
+        price_usd: 350
+        lead_time_mins: 240
+        availability: "08:00-15:00"
+        properties: [coastal-haven]
+
+      - id: kayak_rental
+        name: "Kayak/Paddleboard Rental — 2 hrs"
+        price_usd: 85
+        lead_time_mins: 30
+        availability: "08:00-17:00"
+        properties: [coastal-haven]
+
+      - id: ski_equipment_rental
+        name: "Premium Ski Equipment Package"
+        price_usd: 195
+        lead_time_mins: 120
+        availability: "07:00-16:00"
+        notes: "Includes fitting and boot heating"
+        properties: [summit-lodge]
+
+      - id: guided_snowshoe
+        name: "Guided Snowshoe Tour — 3 hrs"
+        price_usd: 225
+        lead_time_mins: 480
+        availability: "09:00-14:00"
+        notes: "Maximum 8 guests"
+        properties: [summit-lodge]
+
+  housekeeping:
+    category: housekeeping
+    items:
+      - id: extra_towels
+        name: "Extra Towels"
+        price_usd: 0
+        lead_time_mins: 20
+        availability: "07:00-22:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: extra_pillows
+        name: "Additional Pillows"
+        price_usd: 0
+        lead_time_mins: 20
+        availability: "07:00-22:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: early_turndown
+        name: "Early Turndown Service"
+        price_usd: 0
+        lead_time_mins: 60
+        availability: "17:00-21:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: express_laundry
+        name: "Express Laundry (4-hour turnaround)"
+        price_usd: 45
+        lead_time_mins: 30
+        availability: "08:00-18:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+  special_requests:
+    category: special_requests
+    items:
+      - id: flower_arrangement
+        name: "Custom Flower Arrangement"
+        price_usd: 95
+        lead_time_mins: 240
+        availability: "09:00-18:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: champagne_celebration
+        name: "Celebration Setup (champagne, cake, balloons)"
+        price_usd: 175
+        lead_time_mins: 480
+        availability: "10:00-20:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: in_room_yoga
+        name: "In-Room Yoga Session — 60 min"
+        price_usd: 145
+        lead_time_mins: 240
+        availability: "07:00-18:00"
+        properties: [meridian, coastal-haven, summit-lodge]
+
+      - id: babysitting
+        name: "Childcare / Babysitting (per hour)"
+        price_usd: 55
+        lead_time_mins: 480
+        availability: "09:00-23:00"
+        notes: "Background-checked staff, references available"
+        properties: [meridian, coastal-haven, summit-lodge]

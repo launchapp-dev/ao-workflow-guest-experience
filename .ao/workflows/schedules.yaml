@@ -1,0 +1,15 @@
+schedules:
+  - id: daily-arrivals-schedule
+    cron: "0 6 * * *"
+    workflow_ref: daily-arrivals
+    enabled: true
+
+  - id: post-stay-feedback-schedule
+    cron: "0 10 * * *"
+    workflow_ref: post-stay-feedback
+    enabled: true
+
+  - id: weekly-satisfaction-review-schedule
+    cron: "0 8 * * 1"
+    workflow_ref: weekly-satisfaction-review
+    enabled: true

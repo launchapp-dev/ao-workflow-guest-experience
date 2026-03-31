@@ -1,0 +1,159 @@
+survey_version: "2.1"
+send_timing_hours_after_checkout: 24
+
+templates:
+  post_stay:
+    id: post_stay
+    name: "Post-Stay Guest Satisfaction Survey"
+    intro: "Thank you for staying with us at {property_name}. Your feedback helps us create exceptional experiences for every guest."
+
+    sections:
+      - id: overall
+        name: "Overall Experience"
+        questions:
+          - id: overall_satisfaction
+            text: "Overall, how satisfied were you with your stay?"
+            type: rating_scale
+            scale: 1-10
+            nps_question: true
+          - id: likelihood_return
+            text: "How likely are you to stay with us again?"
+            type: rating_scale
+            scale: 1-10
+          - id: likelihood_recommend
+            text: "How likely are you to recommend us to a friend or colleague?"
+            type: rating_scale
+            scale: 1-10
+
+      - id: room
+        name: "Room & Accommodation"
+        questions:
+          - id: room_cleanliness
+            text: "How would you rate the cleanliness of your room?"
+            type: rating_scale
+            scale: 1-5
+            labels: {1: "Very poor", 3: "Average", 5: "Exceptional"}
+          - id: room_comfort
+            text: "How comfortable was your room (bed, temperature, noise level)?"
+            type: rating_scale
+            scale: 1-5
+          - id: room_amenities
+            text: "How would you rate the room amenities (minibar, toiletries, in-room technology)?"
+            type: rating_scale
+            scale: 1-5
+          - id: room_value
+            text: "Did you feel your room represented good value?"
+            type: rating_scale
+            scale: 1-5
+          - id: room_feedback
+            text: "Any specific comments about your room?"
+            type: open_text
+            optional: true
+
+      - id: service
+        name: "Service & Staff"
+        questions:
+          - id: staff_friendliness
+            text: "How friendly and welcoming was our staff?"
+            type: rating_scale
+            scale: 1-5
+          - id: staff_responsiveness
+            text: "How quickly and effectively did staff respond to your requests?"
+            type: rating_scale
+            scale: 1-5
+          - id: staff_knowledge
+            text: "How knowledgeable were staff about the property and local area?"
+            type: rating_scale
+            scale: 1-5
+          - id: personalization
+            text: "Did you feel that the service was personalized to your preferences?"
+            type: rating_scale
+            scale: 1-5
+          - id: staff_standout
+            text: "Was there a specific staff member who made your stay exceptional? (Name and why)"
+            type: open_text
+            optional: true
+          - id: service_feedback
+            text: "Any other service feedback?"
+            type: open_text
+            optional: true
+
+      - id: dining
+        name: "Dining & Food & Beverage"
+        questions:
+          - id: dining_quality
+            text: "How would you rate the food quality?"
+            type: rating_scale
+            scale: 1-5
+            skip_if: "no_dining_visit"
+          - id: dining_variety
+            text: "Was there sufficient variety to meet your dietary needs and preferences?"
+            type: rating_scale
+            scale: 1-5
+            skip_if: "no_dining_visit"
+          - id: dining_value
+            text: "How would you rate the value for money at our dining outlets?"
+            type: rating_scale
+            scale: 1-5
+            skip_if: "no_dining_visit"
+          - id: dining_feedback
+            text: "Any dining feedback or highlights?"
+            type: open_text
+            optional: true
+
+      - id: facilities
+        name: "Facilities & Amenities"
+        questions:
+          - id: spa_rating
+            text: "If you used our spa, how would you rate your experience?"
+            type: rating_scale
+            scale: 1-5
+            optional: true
+            skip_if: "no_spa_visit"
+          - id: fitness_rating
+            text: "If you used our fitness facilities, how would you rate them?"
+            type: rating_scale
+            scale: 1-5
+            optional: true
+            skip_if: "no_fitness_visit"
+          - id: pool_rating
+            text: "If you used our pool area, how would you rate the experience?"
+            type: rating_scale
+            scale: 1-5
+            optional: true
+            skip_if: "no_pool_visit"
+          - id: facilities_general
+            text: "Overall, how would you rate our facilities and common areas?"
+            type: rating_scale
+            scale: 1-5
+
+      - id: closing
+        name: "Final Thoughts"
+        questions:
+          - id: best_part
+            text: "What was the best part of your stay?"
+            type: open_text
+            optional: false
+          - id: improvement
+            text: "What is the one thing we could have done better?"
+            type: open_text
+            optional: true
+          - id: future_interest
+            text: "Which of our other properties would you like to visit?"
+            type: multiple_choice
+            options: ["The Meridian (Chicago)", "Coastal Haven (Malibu)", "Summit Lodge (Aspen)", "Already visited all three"]
+            optional: true
+
+nps_calculation:
+  promoters: "9-10"
+  passives: "7-8"
+  detractors: "0-6"
+  formula: "((promoters / total) - (detractors / total)) * 100"
+  target_nps: 65
+
+category_scoring:
+  room: [room_cleanliness, room_comfort, room_amenities, room_value]
+  service: [staff_friendliness, staff_responsiveness, staff_knowledge, personalization]
+  dining: [dining_quality, dining_variety, dining_value]
+  facilities: [spa_rating, fitness_rating, pool_rating, facilities_general]
+  overall: [overall_satisfaction, likelihood_return, likelihood_recommend]

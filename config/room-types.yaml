@@ -1,0 +1,127 @@
+room_types:
+  standard:
+    id: standard
+    name: "Standard Room"
+    base_rate_usd_per_night: 350
+    capacity:
+      max_guests: 2
+      bed_options: ["king", "two_queens"]
+    size_sqft: 380
+    features:
+      - flat_screen_tv
+      - minibar
+      - espresso_machine
+      - rainfall_shower
+      - work_desk
+      - high_speed_wifi
+    views: ["city", "courtyard", "garden"]
+    amenities_included:
+      - welcome_amenity
+      - daily_housekeeping
+      - turndown_service
+
+  deluxe:
+    id: deluxe
+    name: "Deluxe Room"
+    base_rate_usd_per_night: 525
+    capacity:
+      max_guests: 2
+      bed_options: ["king"]
+    size_sqft: 520
+    features:
+      - flat_screen_tv
+      - premium_minibar
+      - espresso_machine
+      - soaking_tub_and_shower
+      - work_desk
+      - high_speed_wifi
+      - seating_area
+    views: ["city_premium", "ocean", "mountain"]
+    amenities_included:
+      - welcome_amenity
+      - daily_housekeeping
+      - turndown_service
+      - morning_newspaper
+      - premium_bath_products
+
+  premier:
+    id: premier
+    name: "Premier Room"
+    base_rate_usd_per_night: 750
+    capacity:
+      max_guests: 3
+      bed_options: ["king"]
+    size_sqft: 680
+    features:
+      - flat_screen_tv_living_room_and_bedroom
+      - premium_minibar
+      - espresso_machine
+      - soaking_tub_and_walk_in_shower
+      - separate_living_area
+      - high_speed_wifi
+      - butler_pantry
+    views: ["panoramic_city", "panoramic_ocean", "panoramic_mountain"]
+    amenities_included:
+      - welcome_amenity
+      - daily_housekeeping
+      - turndown_service
+      - morning_newspaper
+      - premium_bath_products
+      - complimentary_breakfast
+      - afternoon_tea_service
+
+  suite:
+    id: suite
+    name: "Suite"
+    base_rate_usd_per_night: 1250
+    capacity:
+      max_guests: 4
+      bed_options: ["king"]
+      additional_rooms: ["living_room", "dining_area"]
+    size_sqft: 1100
+    features:
+      - multiple_flat_screens
+      - full_wet_bar
+      - espresso_machine_and_french_press
+      - soaking_tub_and_dual_rainfall_shower
+      - separate_living_and_dining
+      - high_speed_wifi
+      - private_balcony_or_terrace
+      - in_room_safe_large
+    views: ["panoramic_best_available"]
+    amenities_included:
+      - personalized_welcome_amenity
+      - twice_daily_housekeeping
+      - nightly_turndown_with_chocolates
+      - daily_newspaper
+      - luxury_bath_products
+      - complimentary_breakfast_for_two
+      - priority_restaurant_reservations
+      - dedicated_concierge_line
+
+  penthouse:
+    id: penthouse
+    name: "Penthouse Suite"
+    base_rate_usd_per_night: 3500
+    capacity:
+      max_guests: 6
+      bed_options: ["king"]
+      additional_rooms: ["living_room", "dining_room", "study", "2_bathrooms"]
+    size_sqft: 2800
+    features:
+      - home_theatre_setup
+      - full_kitchen
+      - private_terrace_with_hot_tub
+      - grand_piano
+      - butler_service
+      - personal_chef_available
+      - private_elevator_access
+    views: ["360_degree_panoramic"]
+    amenities_included:
+      - full_butler_service
+      - all_meals_included
+      - private_transfers
+      - dedicated_concierge
+      - all_spa_treatments_included
+      - daily_fresh_flowers
+      - personalized_bar_stocking

@@ -1,0 +1,138 @@
+properties:
+  - id: meridian
+    name: "The Meridian"
+    location:
+      city: Chicago
+      state: IL
+      address: "875 N Michigan Ave, Chicago, IL 60611"
+      neighborhood: "Magnificent Mile"
+    type: urban_luxury
+    total_rooms: 120
+    floors: 18
+    check_in_time: "15:00"
+    check_out_time: "11:00"
+    operating_hours:
+      front_desk: "24/7"
+      concierge: "07:00-23:00"
+      room_service: "06:00-24:00"
+      spa: "07:00-21:00"
+      fitness_center: "05:00-23:00"
+      restaurant: "06:30-23:00"
+      bar: "11:00-01:00"
+    amenities:
+      - rooftop_bar
+      - indoor_pool
+      - full_spa
+      - fitness_center
+      - business_center
+      - valet_parking
+      - pet_friendly
+      - electric_vehicle_charging
+    nearby:
+      - "Art Institute of Chicago (0.8 mi)"
+      - "Millennium Park (0.6 mi)"
+      - "Navy Pier (1.2 mi)"
+      - "Chicago Riverwalk (0.4 mi)"
+      - "Magnificent Mile shopping (on-site)"
+    room_inventory:
+      floors_1_to_5: standard_and_deluxe
+      floors_6_to_12: deluxe_and_premier
+      floors_13_to_16: suite_floor
+      floors_17_to_18: penthouse
+    quiet_zones:
+      - "Floors 14+ away from elevator bank (rooms ending in 01-04)"
+      - "East wing floors 6-12 (away from street noise)"
+    known_issues: []
+
+  - id: coastal-haven
+    name: "Coastal Haven"
+    location:
+      city: Malibu
+      state: CA
+      address: "32480 Pacific Coast Hwy, Malibu, CA 90265"
+      neighborhood: "Malibu Colony"
+    type: coastal_resort
+    total_rooms: 80
+    floors: 4
+    check_in_time: "15:00"
+    check_out_time: "12:00"
+    operating_hours:
+      front_desk: "24/7"
+      concierge: "07:00-22:00"
+      room_service: "07:00-22:00"
+      spa: "08:00-20:00"
+      fitness_center: "06:00-21:00"
+      restaurant: "07:00-22:00"
+      beach_bar: "11:00-sunset"
+    amenities:
+      - private_beach_access
+      - outdoor_infinity_pool
+      - full_spa
+      - fitness_center
+      - surf_equipment_rental
+      - kayak_and_paddleboard
+      - fire_pit_lounge
+      - organic_garden
+      - complimentary_bikes
+    nearby:
+      - "Leo Carrillo State Beach (3 mi)"
+      - "Malibu Pier (8 mi)"
+      - "Point Dume Nature Preserve (2.5 mi)"
+      - "Geoffrey's Malibu restaurant (2 mi)"
+      - "Malibu Country Mart (6 mi)"
+    room_inventory:
+      ground_floor: garden_view_rooms
+      second_floor: ocean_view_deluxe
+      third_floor: ocean_view_suites
+      fourth_floor: penthouse_suite
+    quiet_zones:
+      - "All rooms are quiet (coastal setting)"
+      - "Garden side rooms away from bar: ground floor west wing"
+    known_issues:
+      - "Room 215: ocean view partially obstructed by palm tree — disclose to guest"
+
+  - id: summit-lodge
+    name: "Summit Lodge"
+    location:
+      city: Aspen
+      state: CO
+      address: "100 Mountain Village Blvd, Aspen, CO 81611"
+      neighborhood: "Mountain Village"
+    type: mountain_lodge
+    total_rooms: 45
+    floors: 3
+    check_in_time: "16:00"
+    check_out_time: "11:00"
+    operating_hours:
+      front_desk: "24/7"
+      concierge: "07:00-22:00"
+      room_service: "07:00-22:00"
+      spa: "08:00-20:00"
+      ski_concierge: "07:00-18:00"
+      restaurant: "07:30-22:00"
+      bar: "12:00-00:00"
+    amenities:
+      - ski_in_ski_out
+      - heated_outdoor_pool
+      - hot_tubs
+      - full_spa
+      - ski_valet
+      - equipment_storage
+      - boot_warming_room
+      - après_ski_lounge
+      - guided_snowshoe_tours
+      - helipad_nearby
+    nearby:
+      - "Ajax Mountain / Aspen Mountain (ski-in)"
+      - "Aspen Art Museum (0.5 mi)"
+      - "Maroon Bells (12 mi, shuttle available)"
+      - "Aspen Downtown (0.7 mi)"
+      - "Snowmass Village (7 mi, free shuttle)"
+    room_inventory:
+      ground_floor: cozy_lodge_rooms
+      second_floor: mountain_view_deluxe
+      third_floor: summit_suites
+    quiet_zones:
+      - "All rooms — property is naturally quiet"
+      - "East wing away from après-ski lounge (rooms 301-315)"
+    known_issues: []

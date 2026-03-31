@@ -1,0 +1,19 @@
+{
+  "booking_id": "BK-2026-001",
+  "guest_id": "GUEST-001",
+  "property": "meridian",
+  "check_in_date": "2026-04-01",
+  "check_out_date": "2026-04-04",
+  "room_type_requested": "deluxe",
+  "guests_count": 1,
+  "special_requests": [
+    "High floor preferred",
+    "Extra sparkling water in minibar",
+    "Morning newspaper"
+  ],
+  "occasion": null,
+  "rate_code": "GOLD_MEMBER",
+  "notes": "Business traveler, regular. Arrives late — after 9pm. Needs desk lamp.",
+  "created_at": "2026-03-15T14:22:00Z",
+  "status": "confirmed"
+}

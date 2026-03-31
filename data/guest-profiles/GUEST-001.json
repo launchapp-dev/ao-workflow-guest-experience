@@ -1,0 +1,105 @@
+{
+  "guest_id": "GUEST-001",
+  "first_name": "Marcus",
+  "last_name": "Chen",
+  "email": "m.chen@innovatecorp.com",
+  "phone": "+1-312-555-0142",
+  "loyalty_tier": "gold",
+  "loyalty": {
+    "member_since": "2020-03-15",
+    "total_stays": 14,
+    "total_nights": 38,
+    "total_spend_usd": 28450,
+    "points_balance": 14200,
+    "current_year_stays": 3,
+    "current_year_nights": 9
+  },
+  "preferences": {
+    "room": {
+      "floor": "high",
+      "min_floor": 12,
+      "view": "city",
+      "bed_type": "king",
+      "temperature_f": 70
+    },
+    "dietary": {
+      "restrictions": [],
+      "preferences": ["sparkling water", "dark chocolate"],
+      "coffee": "black espresso"
+    },
+    "pillow": "firm",
+    "wake_up_call": "07:00",
+    "minibar": ["sparkling water", "dark chocolate", "mixed nuts"],
+    "newspaper": "Wall Street Journal",
+    "special_needs": []
+  },
+  "inferred_preferences": [
+    {
+      "preference": "Late arrivals — books high-floor rooms, checks in after 9pm frequently",
+      "confidence": "high",
+      "evidence": "8 of 14 stays had check-in after 21:00",
+      "recorded_at": "2025-11-20"
+    },
+    {
+      "preference": "Solo business traveler — always 1 guest, always requests good desk and lighting",
+      "confidence": "high",
+      "evidence": "14 stays all solo, 6 explicit desk lamp requests",
+      "recorded_at": "2025-11-20"
+    },
+    {
+      "preference": "Prefers quiet floors — history shows dissatisfaction with noisy rooms",
+      "confidence": "medium",
+      "evidence": "1 noise complaint (2024), subsequent stays always requested quiet floor",
+      "recorded_at": "2024-08-12"
+    },
+    {
+      "preference": "Prefers The Meridian for Chicago trips — books 2-3 times per year",
+      "confidence": "high",
+      "evidence": "12 of 14 stays at Meridian",
+      "recorded_at": "2026-01-05"
+    }
+  ],
+  "stay_history": [
+    {
+      "booking_id": "BK-2024-087",
+      "property": "meridian",
+      "check_in": "2024-07-14",
+      "check_out": "2024-07-17",
+      "room": "1403",
+      "room_type": "deluxe",
+      "overall_satisfaction": 4.5,
+      "nps": 9,
+      "notes": "Happy with room, minor comment about noise from street on first night"
+    },
+    {
+      "booking_id": "BK-2024-142",
+      "property": "meridian",
+      "check_in": "2024-10-08",
+      "check_out": "2024-10-10",
+      "room": "1508",
+      "room_type": "deluxe",
+      "overall_satisfaction": 5.0,
+      "nps": 10,
+      "notes": "Perfect stay. Mentioned the sparkling water and chocolate by name."
+    },
+    {
+      "booking_id": "BK-2025-023",
+      "property": "meridian",
+      "check_in": "2025-02-11",
+      "check_out": "2025-02-14",
+      "room": "1612",
+      "room_type": "deluxe",
+      "overall_satisfaction": 4.8,
+      "nps": 10,
+      "notes": "Asked about daughter's piano recital (noted for future)"
+    }
+  ],
+  "flags": {
+    "vip": false,
+    "noise_sensitive": true,
+    "accessibility_needs": false,
+    "frequent_complaints": false
+  },
+  "relationship_notes": "Reliable Gold member heading toward Platinum. Business traveler who values efficiency and quiet. Named-checked the sparkling water stocking — remembers and appreciates the attention to detail. Has a daughter learning piano (mentioned Feb 2025 stay).",
+  "updated_at": "2026-03-01T09:00:00Z"
+}

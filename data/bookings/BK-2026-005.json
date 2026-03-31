@@ -1,0 +1,19 @@
+{
+  "booking_id": "BK-2026-005",
+  "guest_id": "GUEST-005",
+  "property": "coastal-haven",
+  "check_in_date": "2026-04-03",
+  "check_out_date": "2026-04-07",
+  "room_type_requested": "deluxe",
+  "guests_count": 2,
+  "special_requests": [
+    "Vegan meal options",
+    "Yoga mat in room",
+    "Oat milk in minibar"
+  ],
+  "occasion": "anniversary",
+  "rate_code": "SILVER_MEMBER",
+  "notes": "5th anniversary. Silver member. Health-conscious couple.",
+  "created_at": "2026-03-10T08:15:00Z",
+  "status": "confirmed"
+}

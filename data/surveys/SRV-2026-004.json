@@ -1,0 +1,50 @@
+{
+  "survey_id": "SRV-2026-004",
+  "booking_id": "BK-2024-038",
+  "guest_id": "GUEST-003",
+  "property": "summit-lodge",
+  "check_in_date": "2024-04-02",
+  "check_out_date": "2024-04-09",
+  "survey_sent_at": "2024-04-10T10:00:00Z",
+  "survey_completed_at": "2024-04-10T20:15:00Z",
+  "status": "analyzed",
+  "nps_score": 9,
+  "response": {
+    "overall_satisfaction": 9,
+    "likelihood_return": 10,
+    "likelihood_recommend": 9,
+    "room_cleanliness": 5,
+    "room_comfort": 5,
+    "room_amenities": 5,
+    "room_value": 4,
+    "staff_friendliness": 5,
+    "staff_responsiveness": 4,
+    "staff_knowledge": 5,
+    "personalization": 5,
+    "dining_quality": 4,
+    "dining_variety": 3,
+    "dining_value": 4,
+    "facilities_general": 5,
+    "best_part": "The mountains, the skiing, the feeling that everyone here knows me.",
+    "improvement": "Boot warming room was at capacity on Wednesday — had to wait 20 minutes. Should have more capacity or a reservation system for peak days.",
+    "staff_standout": "Carlos at ski concierge — perennial standout.",
+    "future_interest": "Summit Lodge (Aspen)"
+  },
+  "category_scores": {
+    "room": 4.75,
+    "service": 4.75,
+    "dining": 3.67,
+    "facilities": 5.0,
+    "overall": 9.33
+  },
+  "sentiment": "positive",
+  "themes": [
+    "boot_warming_capacity_issue",
+    "staff_recognition_carlos_again",
+    "dining_variety_limited",
+    "belonging_expressed",
+    "operational_suggestion_reservation_system"
+  ],
+  "analyzed_at": "2024-04-11T09:00:00Z",
+  "analyst_notes": "Strong stay. Boot warming capacity issue is operational — worth raising with F&B. Carlos gets another mention. Dining variety at Summit continues to be flagged."
+}

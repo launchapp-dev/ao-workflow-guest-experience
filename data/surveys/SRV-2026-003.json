@@ -1,0 +1,50 @@
+{
+  "survey_id": "SRV-2026-003",
+  "booking_id": "BK-2024-087",
+  "guest_id": "GUEST-001",
+  "property": "meridian",
+  "check_in_date": "2024-07-14",
+  "check_out_date": "2024-07-17",
+  "survey_sent_at": "2024-07-18T10:00:00Z",
+  "survey_completed_at": "2024-07-19T08:30:00Z",
+  "status": "analyzed",
+  "nps_score": 8,
+  "response": {
+    "overall_satisfaction": 8,
+    "likelihood_return": 9,
+    "likelihood_recommend": 8,
+    "room_cleanliness": 5,
+    "room_comfort": 4,
+    "room_amenities": 4,
+    "room_value": 4,
+    "staff_friendliness": 4,
+    "staff_responsiveness": 4,
+    "staff_knowledge": 4,
+    "personalization": 3,
+    "dining_quality": 4,
+    "dining_variety": 4,
+    "dining_value": 3,
+    "facilities_general": 4,
+    "best_part": "Location is unbeatable. Room was clean and well-appointed.",
+    "improvement": "The noise from Michigan Ave was noticeable the first night. Light sleeper, so this was disruptive. Also, the room felt standard — not particularly personalized.",
+    "staff_standout": null,
+    "future_interest": "The Meridian (Chicago)"
+  },
+  "category_scores": {
+    "room": 4.25,
+    "service": 3.75,
+    "dining": 3.67,
+    "facilities": 4.0,
+    "overall": 8.33
+  },
+  "sentiment": "neutral",
+  "themes": [
+    "noise_street_level",
+    "personalization_lacking",
+    "location_praised",
+    "cleanliness_good",
+    "room_not_memorable"
+  ],
+  "analyzed_at": "2024-07-20T09:00:00Z",
+  "analyst_notes": "Satisfied but not delighted. Noise complaint on ground-floor-adjacent room. Personalization miss for this guest who now has 10+ visits. This was an early stay in his history — profile was thin. Much better personalization since."
+}

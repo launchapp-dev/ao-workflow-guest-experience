@@ -1,0 +1,45 @@
+{
+  "guest_id": "GUEST-004",
+  "first_name": "Jordan",
+  "last_name": "Blake",
+  "email": "jblake@techconf.org",
+  "phone": "+1-503-555-0174",
+  "loyalty_tier": "bronze",
+  "loyalty": {
+    "member_since": "2026-04-02",
+    "total_stays": 0,
+    "total_nights": 0,
+    "total_spend_usd": 0,
+    "points_balance": 0,
+    "current_year_stays": 0,
+    "current_year_nights": 0
+  },
+  "preferences": {
+    "room": {
+      "floor": null,
+      "view": null,
+      "bed_type": "two_queens",
+      "temperature_f": null
+    },
+    "dietary": {
+      "restrictions": ["gluten_free"],
+      "preferences": [],
+      "coffee": null
+    },
+    "pillow": null,
+    "wake_up_call": null,
+    "minibar": [],
+    "newspaper": null,
+    "special_needs": []
+  },
+  "inferred_preferences": [],
+  "stay_history": [],
+  "flags": {
+    "vip": false,
+    "noise_sensitive": false,
+    "accessibility_needs": false,
+    "frequent_complaints": false
+  },
+  "relationship_notes": "First-time guest, conference attendee. Short stay. Gluten-free dietary restriction noted — must be reflected in any food offerings.",
+  "updated_at": "2026-03-25T11:00:00Z"
+}

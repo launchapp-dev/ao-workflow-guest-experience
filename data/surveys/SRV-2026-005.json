@@ -1,0 +1,52 @@
+{
+  "survey_id": "SRV-2026-005",
+  "booking_id": "BK-2024-195",
+  "guest_id": "GUEST-005",
+  "property": "coastal-haven",
+  "check_in_date": "2024-04-03",
+  "check_out_date": "2024-04-07",
+  "survey_sent_at": "2024-04-08T10:00:00Z",
+  "survey_completed_at": "2024-04-08T13:00:00Z",
+  "status": "analyzed",
+  "nps_score": 10,
+  "response": {
+    "overall_satisfaction": 10,
+    "likelihood_return": 10,
+    "likelihood_recommend": 10,
+    "room_cleanliness": 5,
+    "room_comfort": 5,
+    "room_amenities": 5,
+    "room_value": 4,
+    "staff_friendliness": 5,
+    "staff_responsiveness": 5,
+    "staff_knowledge": 5,
+    "personalization": 5,
+    "dining_quality": 5,
+    "dining_variety": 5,
+    "dining_value": 4,
+    "spa_rating": 5,
+    "facilities_general": 5,
+    "best_part": "The vegan options were genuinely world-class. The chef came out to talk through the menu with us — that kind of care is rare. The beach access and private sunset made this the best anniversary we've had.",
+    "improvement": "Room value is high but still feels like a stretch for what you get vs. comparable properties. Worth it for us, but hard to recommend to price-conscious friends.",
+    "staff_standout": "Chef Antoine and the entire beach setup team. Perfection.",
+    "future_interest": "Coastal Haven (Malibu)"
+  },
+  "category_scores": {
+    "room": 4.75,
+    "service": 5.0,
+    "dining": 4.67,
+    "facilities": 5.0,
+    "overall": 10.0
+  },
+  "sentiment": "positive",
+  "themes": [
+    "vegan_dining_exceptional",
+    "chef_recognition_antoine",
+    "beach_experience_highlight",
+    "anniversary_perfect",
+    "price_value_perception",
+    "loyalty_expressed"
+  ],
+  "analyzed_at": "2024-04-09T09:00:00Z",
+  "analyst_notes": "Perfect NPS. Chef Antoine recognition. Price/value perception comes up — worth examining whether guest perception of value can be improved through packaging or inclusions rather than pricing."
+}

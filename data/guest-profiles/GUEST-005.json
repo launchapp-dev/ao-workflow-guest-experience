@@ -1,0 +1,87 @@
+{
+  "guest_id": "GUEST-005",
+  "first_name": "Amara",
+  "last_name": "Okafor",
+  "email": "amara.okafor@designhaus.co",
+  "phone": "+1-646-555-0238",
+  "loyalty_tier": "silver",
+  "loyalty": {
+    "member_since": "2022-09-01",
+    "total_stays": 6,
+    "total_nights": 18,
+    "total_spend_usd": 11300,
+    "points_balance": 5650,
+    "current_year_stays": 1,
+    "current_year_nights": 3
+  },
+  "preferences": {
+    "room": {
+      "floor": null,
+      "view": "ocean",
+      "bed_type": "king",
+      "temperature_f": 72
+    },
+    "dietary": {
+      "restrictions": ["vegan"],
+      "preferences": ["oat milk", "fresh fruit", "green smoothie"],
+      "coffee": "oat milk latte"
+    },
+    "pillow": "soft",
+    "wake_up_call": null,
+    "minibar": ["oat milk", "fresh fruit", "kombucha", "dark chocolate (dairy-free)"],
+    "newspaper": null,
+    "special_needs": []
+  },
+  "inferred_preferences": [
+    {
+      "preference": "Wellness-focused — requests yoga mat, uses pool/spa when available",
+      "confidence": "high",
+      "evidence": "Yoga mat request in 4 of 6 bookings, spa used in 3 stays",
+      "recorded_at": "2025-06-01"
+    },
+    {
+      "preference": "Travels with partner for anniversaries and special occasions",
+      "confidence": "high",
+      "evidence": "3 stays with 2 guests, all marked anniversary or birthday",
+      "recorded_at": "2025-09-10"
+    },
+    {
+      "preference": "Favors Coastal Haven — all stays at this property",
+      "confidence": "high",
+      "evidence": "6 of 6 stays at coastal-haven",
+      "recorded_at": "2025-11-01"
+    }
+  ],
+  "stay_history": [
+    {
+      "booking_id": "BK-2025-089",
+      "property": "coastal-haven",
+      "check_in": "2025-09-10",
+      "check_out": "2025-09-13",
+      "room": "302",
+      "room_type": "suite",
+      "overall_satisfaction": 4.7,
+      "nps": 9,
+      "notes": "4th anniversary stay. Loved the personalized setup. One small comment: kombucha was not in minibar initially."
+    },
+    {
+      "booking_id": "BK-2024-195",
+      "property": "coastal-haven",
+      "check_in": "2024-04-03",
+      "check_out": "2024-04-07",
+      "room": "208",
+      "room_type": "deluxe",
+      "overall_satisfaction": 5.0,
+      "nps": 10,
+      "notes": "Anniversary trip. Praised staff knowledge of vegan options."
+    }
+  ],
+  "flags": {
+    "vip": false,
+    "noise_sensitive": false,
+    "accessibility_needs": false,
+    "frequent_complaints": false
+  },
+  "relationship_notes": "Health-conscious wellness traveler. Comes every year for anniversary. Vegan — any food service must be verified vegan. Close to Gold tier (needs 4 more stays). Kombucha missed from minibar once — note to never miss it again.",
+  "updated_at": "2026-03-10T08:15:00Z"
+}

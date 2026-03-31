@@ -1,0 +1,51 @@
+{
+  "survey_id": "SRV-2026-001",
+  "booking_id": "BK-2025-089",
+  "guest_id": "GUEST-005",
+  "property": "coastal-haven",
+  "check_in_date": "2025-09-10",
+  "check_out_date": "2025-09-13",
+  "survey_sent_at": "2025-09-14T10:00:00Z",
+  "survey_completed_at": "2025-09-14T14:23:00Z",
+  "status": "analyzed",
+  "nps_score": 9,
+  "response": {
+    "overall_satisfaction": 9,
+    "likelihood_return": 10,
+    "likelihood_recommend": 9,
+    "room_cleanliness": 5,
+    "room_comfort": 5,
+    "room_amenities": 4,
+    "room_value": 4,
+    "staff_friendliness": 5,
+    "staff_responsiveness": 5,
+    "staff_knowledge": 5,
+    "personalization": 5,
+    "dining_quality": 4,
+    "dining_variety": 4,
+    "dining_value": 3,
+    "facilities_general": 5,
+    "spa_rating": 5,
+    "best_part": "The staff remembered my preferences from last year and had the oat milk latte waiting. That's the kind of detail that makes me feel genuinely welcomed, not just processed.",
+    "improvement": "The kombucha wasn't in the minibar initially — this has happened before. Minor but worth noting.",
+    "staff_standout": "Miguel at the front desk — remembered our anniversary and arranged a surprise sunset dinner setup on the terrace. Absolutely wonderful.",
+    "future_interest": "Coastal Haven (Malibu)"
+  },
+  "category_scores": {
+    "room": 4.5,
+    "service": 5.0,
+    "dining": 3.67,
+    "facilities": 5.0,
+    "overall": 9.33
+  },
+  "sentiment": "positive",
+  "themes": [
+    "personalization_praised",
+    "staff_recognition_miguel",
+    "minibar_miss_kombucha",
+    "anniversary_experience_positive",
+    "dining_value_concern"
+  ],
+  "analyzed_at": "2025-09-15T09:00:00Z",
+  "analyst_notes": "High satisfaction. One recurring minibar miss (kombucha). Dining value concern is worth monitoring — third guest this month to mention it. Miguel at front desk deserves recognition."
+}

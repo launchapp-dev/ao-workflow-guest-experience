@@ -1,0 +1,93 @@
+{
+  "guest_id": "GUEST-003",
+  "first_name": "Elena",
+  "last_name": "Vasquez",
+  "email": "elena.vasquez@outlook.com",
+  "phone": "+1-720-555-0391",
+  "loyalty_tier": "platinum",
+  "loyalty": {
+    "member_since": "2018-12-01",
+    "total_stays": 37,
+    "total_nights": 142,
+    "total_spend_usd": 89200,
+    "points_balance": 44600,
+    "current_year_stays": 2,
+    "current_year_nights": 8
+  },
+  "preferences": {
+    "room": {
+      "floor": "any",
+      "view": "mountain",
+      "bed_type": "king",
+      "temperature_f": 66
+    },
+    "dietary": {
+      "restrictions": ["no red meat"],
+      "preferences": ["green tea", "protein-heavy breakfast"],
+      "coffee": null
+    },
+    "pillow": "medium",
+    "wake_up_call": "06:15",
+    "minibar": ["green tea sachets", "protein bars", "sparkling water"],
+    "newspaper": null,
+    "special_needs": []
+  },
+  "inferred_preferences": [
+    {
+      "preference": "Early riser — breakfast at 06:30, on mountain by 07:00",
+      "confidence": "high",
+      "evidence": "All 37 stays have early breakfast orders, ski concierge contacted before 07:00",
+      "recorded_at": "2025-03-01"
+    },
+    {
+      "preference": "Solo skier — doesn't need two-person setup, just efficiency",
+      "confidence": "high",
+      "evidence": "37 solo stays at summit-lodge",
+      "recorded_at": "2024-01-15"
+    },
+    {
+      "preference": "Prefers end-of-season early April window — best snow conditions + thinner crowds",
+      "confidence": "high",
+      "evidence": "33 of 37 stays are in April (1st-15th)",
+      "recorded_at": "2025-04-01"
+    },
+    {
+      "preference": "Never books spa despite availability — activity-focused",
+      "confidence": "medium",
+      "evidence": "0 spa bookings across 37 stays",
+      "recorded_at": "2024-04-08"
+    }
+  ],
+  "stay_history": [
+    {
+      "booking_id": "BK-2025-041",
+      "property": "summit-lodge",
+      "check_in": "2025-04-01",
+      "check_out": "2025-04-08",
+      "room": "301",
+      "room_type": "suite",
+      "overall_satisfaction": 5.0,
+      "nps": 10,
+      "notes": "Perfect as always. Mentioned she noticed the green tea was already in the room."
+    },
+    {
+      "booking_id": "BK-2024-038",
+      "property": "summit-lodge",
+      "check_in": "2024-04-02",
+      "check_out": "2024-04-09",
+      "room": "301",
+      "room_type": "suite",
+      "overall_satisfaction": 4.8,
+      "nps": 10,
+      "notes": "One service hiccup: boot warming room was full on day 3. Resolved same day."
+    }
+  ],
+  "flags": {
+    "vip": true,
+    "noise_sensitive": false,
+    "accessibility_needs": false,
+    "frequent_complaints": false
+  },
+  "relationship_notes": "Our most loyal Summit Lodge guest. 37 stays, essentially lives here in April. She knows the staff by name and they know her. Always requests Room 301 but never explicitly — she just gets it. Platinum since 2020. Green tea ready on arrival is her love language. Due for 40-stay milestone recognition.",
+  "updated_at": "2026-03-01T09:00:00Z"
+}
